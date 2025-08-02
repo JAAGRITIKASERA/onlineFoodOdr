@@ -1,0 +1,11 @@
+.bgFull{
+     background-image: url("../img/banner.jpg");
+ background-color: #cccccc;
+ height:92vh
+}
+.bgFull .container{
+        background: #ffffff87;
+    padding: 20px;
+    width: 50%;
+    border-radius: 15px;
+}
